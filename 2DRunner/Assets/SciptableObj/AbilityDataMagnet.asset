@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 985135b2960af0f45a53bb6e0898081d, type: 3}
+  m_Name: AbilityDataMagnet
+  m_EditorClassIdentifier: 
+  iconBar: {fileID: -588417016607325638, guid: a9a0f4ce3e5e17c4689f74718a286b28, type: 3}
+  iconGameplay: {fileID: 21300000, guid: 9110c61a1fe1a45439f0b781a2c59276, type: 3}
+  abilityParticle: {fileID: 6062667953625571703, guid: ead8c1db644dd9f4b9989f09bafccf3c,
+    type: 3}
+  nameAbility: magnet
+  timeAbility: 10

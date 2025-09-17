@@ -1,0 +1,152 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UIlevelIcons
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings:
+    - serializedVersion: 3
+      m_BuildTarget: Android
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 48
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    packingSettings:
+      serializedVersion: 2
+      padding: 2
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 1
+      enableTightPacking: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 2800000, guid: 668ca0c417e866342a48e5cbcd437b9c, type: 3}
+    - {fileID: 2800000, guid: 4db9d5e5764a12542b6a8dca5d25e0fb, type: 3}
+    - {fileID: 2800000, guid: 1f8ed07d23dfdad49a44fa7cd37fbd0a, type: 3}
+    - {fileID: 2800000, guid: 66a9b82d44bd62e4fbfbf29a4a417064, type: 3}
+    - {fileID: 2800000, guid: 1fcfc557e79794c44be53b50ee7675b2, type: 3}
+    - {fileID: 2800000, guid: 2c21f54d964c00c44b51f8a228b4b8f8, type: 3}
+    - {fileID: 2800000, guid: 0984842072340b247b66be53d1aa3218, type: 3}
+    - {fileID: 2800000, guid: ed9b4959466e15a40940e0945742a2c7, type: 3}
+    - {fileID: 2800000, guid: c58b01326e82872488178b2124c12eef, type: 3}
+    - {fileID: 2800000, guid: 2eccedd08669ebc49bfe471cbb700930, type: 3}
+    - {fileID: 2800000, guid: 30e0d36d88323634c8e64f354139412e, type: 3}
+    - {fileID: 2800000, guid: 48596c2379be3334eb48d69efcd9f1bd, type: 3}
+    - {fileID: 2800000, guid: 415ff1ab5408b1b419b134b1eea68ab4, type: 3}
+    - {fileID: 2800000, guid: 1497ba08ee4c6be42bf10c9f4b5006e2, type: 3}
+    - {fileID: 2800000, guid: 81f3a21874cef4c41b9ce34c80f747dc, type: 3}
+    - {fileID: 2800000, guid: 8b1d0c8de46b8ef4ca081464094011ef, type: 3}
+    - {fileID: 2800000, guid: a6e62b55e977e4c4c9d3aa4fcaf9f6e5, type: 3}
+    - {fileID: 2800000, guid: 2582c7a244f17f54c9fb953210eec8dd, type: 3}
+    - {fileID: 2800000, guid: 717dd9dcb6a02ea4e829eac1bfeb8faf, type: 3}
+    - {fileID: 2800000, guid: 5d141b1efcf3f704da8458472b204737, type: 3}
+    - {fileID: 2800000, guid: 7047519fb47868f4e8b044eb5da9dccf, type: 3}
+    totalSpriteSurfaceArea: 1274956
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 0984842072340b247b66be53d1aa3218, type: 3}
+  - {fileID: 21300000, guid: 2eccedd08669ebc49bfe471cbb700930, type: 3}
+  - {fileID: 21300000, guid: c58b01326e82872488178b2124c12eef, type: 3}
+  - {fileID: 21300000, guid: 2582c7a244f17f54c9fb953210eec8dd, type: 3}
+  - {fileID: 21300000, guid: 48596c2379be3334eb48d69efcd9f1bd, type: 3}
+  - {fileID: 21300000, guid: 668ca0c417e866342a48e5cbcd437b9c, type: 3}
+  - {fileID: 21300000, guid: a6e62b55e977e4c4c9d3aa4fcaf9f6e5, type: 3}
+  - {fileID: 21300000, guid: 4db9d5e5764a12542b6a8dca5d25e0fb, type: 3}
+  - {fileID: 21300000, guid: 1fcfc557e79794c44be53b50ee7675b2, type: 3}
+  - {fileID: 21300000, guid: 1497ba08ee4c6be42bf10c9f4b5006e2, type: 3}
+  - {fileID: 21300000, guid: 81f3a21874cef4c41b9ce34c80f747dc, type: 3}
+  - {fileID: 21300000, guid: ed9b4959466e15a40940e0945742a2c7, type: 3}
+  - {fileID: 21300000, guid: 415ff1ab5408b1b419b134b1eea68ab4, type: 3}
+  - {fileID: 21300000, guid: 717dd9dcb6a02ea4e829eac1bfeb8faf, type: 3}
+  - {fileID: 21300000, guid: 66a9b82d44bd62e4fbfbf29a4a417064, type: 3}
+  - {fileID: 21300000, guid: 2c21f54d964c00c44b51f8a228b4b8f8, type: 3}
+  - {fileID: 21300000, guid: 30e0d36d88323634c8e64f354139412e, type: 3}
+  - {fileID: 21300000, guid: 1f8ed07d23dfdad49a44fa7cd37fbd0a, type: 3}
+  - {fileID: 21300000, guid: 8b1d0c8de46b8ef4ca081464094011ef, type: 3}
+  - {fileID: -307604461769145182, guid: 5d141b1efcf3f704da8458472b204737, type: 3}
+  - {fileID: -6551500989891806460, guid: 5d141b1efcf3f704da8458472b204737, type: 3}
+  - {fileID: -4531424097914290982, guid: 5d141b1efcf3f704da8458472b204737, type: 3}
+  - {fileID: 1694010368897413259, guid: 5d141b1efcf3f704da8458472b204737, type: 3}
+  - {fileID: 3967013670115731300, guid: 5d141b1efcf3f704da8458472b204737, type: 3}
+  - {fileID: 4245215216469754034, guid: 5d141b1efcf3f704da8458472b204737, type: 3}
+  - {fileID: -4605453218417488413, guid: 5d141b1efcf3f704da8458472b204737, type: 3}
+  - {fileID: 5506917166076728132, guid: 5d141b1efcf3f704da8458472b204737, type: 3}
+  - {fileID: 1953371533855226298, guid: 5d141b1efcf3f704da8458472b204737, type: 3}
+  - {fileID: 7720523257364446103, guid: 5d141b1efcf3f704da8458472b204737, type: 3}
+  - {fileID: 9152447102311992994, guid: 7047519fb47868f4e8b044eb5da9dccf, type: 3}
+  - {fileID: -3057044510746302719, guid: 7047519fb47868f4e8b044eb5da9dccf, type: 3}
+  - {fileID: 6604742436965450173, guid: 7047519fb47868f4e8b044eb5da9dccf, type: 3}
+  - {fileID: -182664880843266401, guid: 7047519fb47868f4e8b044eb5da9dccf, type: 3}
+  - {fileID: -6427712104440455436, guid: 7047519fb47868f4e8b044eb5da9dccf, type: 3}
+  - {fileID: 4265304097511517760, guid: 7047519fb47868f4e8b044eb5da9dccf, type: 3}
+  - {fileID: 2604679952870141634, guid: 7047519fb47868f4e8b044eb5da9dccf, type: 3}
+  - {fileID: 607512674435695538, guid: 7047519fb47868f4e8b044eb5da9dccf, type: 3}
+  - {fileID: -883967193359433652, guid: 7047519fb47868f4e8b044eb5da9dccf, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - UI_levelCoin_6xhdpi
+  - UI_levelCoin_9xhdpi
+  - UI_levelCoin_8xhdpi
+  - level7xhdpi
+  - level1xhdpi
+  - level9xhdpi
+  - level6xhdpi
+  - UI_levelCoin_1xhdpi
+  - UI_levelCoin_4xhdpi
+  - level3xhdpi
+  - level4xhdpi
+  - UI_levelCoin_7xhdpi
+  - level2xhdpi
+  - level8xhdpi
+  - UI_levelCoin_3xhdpi
+  - UI_levelCoin_5xhdpi
+  - UI_levelCoin_10xhdpi
+  - UI_levelCoin_2xhdpi
+  - level5xhdpi
+  - levelIcons_8
+  - levelIcons_9
+  - levelIcons_0
+  - levelIcons_1
+  - levelIcons_6
+  - levelIcons_7
+  - levelIcons_4
+  - levelIcons_11
+  - levelIcons_10
+  - levelIcons_12
+  - UI_levelCoinxhdpi_7
+  - UI_levelCoinxhdpi_6
+  - UI_levelCoinxhdpi_5
+  - UI_levelCoinxhdpi_4
+  - UI_levelCoinxhdpi_3
+  - UI_levelCoinxhdpi_2
+  - UI_levelCoinxhdpi_1
+  - UI_levelCoinxhdpi_0
+  - UI_levelCoinxhdpi_8
+  m_RenderDataMap: {}
+  m_Tag: UIlevelIcons
+  m_IsVariant: 0

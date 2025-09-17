@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 04707f195fd60bd438507c5f77d346b1, type: 3}
+  m_Name: LevelDataScore
+  m_EditorClassIdentifier: 
+  spriteLevel:
+  - {fileID: -4531424097914290982, guid: 5d141b1efcf3f704da8458472b204737, type: 3}
+  - {fileID: 1694010368897413259, guid: 5d141b1efcf3f704da8458472b204737, type: 3}
+  - {fileID: -4605453218417488413, guid: 5d141b1efcf3f704da8458472b204737, type: 3}
+  - {fileID: 3967013670115731300, guid: 5d141b1efcf3f704da8458472b204737, type: 3}
+  - {fileID: 4245215216469754034, guid: 5d141b1efcf3f704da8458472b204737, type: 3}
+  - {fileID: -307604461769145182, guid: 5d141b1efcf3f704da8458472b204737, type: 3}
+  - {fileID: -6551500989891806460, guid: 5d141b1efcf3f704da8458472b204737, type: 3}
+  - {fileID: 1953371533855226298, guid: 5d141b1efcf3f704da8458472b204737, type: 3}
+  - {fileID: 5506917166076728132, guid: 5d141b1efcf3f704da8458472b204737, type: 3}
+  - {fileID: 7720523257364446103, guid: 5d141b1efcf3f704da8458472b204737, type: 3}
+  nameLevelEng:
+  - Beginner
+  - Amateur
+  - Experinced
+  - Professional
+  - Expert
+  - Master
+  - Marthon runner
+  - King-marshmallow
+  - God-marshmallow
+  - MLG-PRO
+  nameLevelRus:
+  - "\u041D\u043E\u0432\u0438\u0447\u043E\u043A"
+  - "\u041B\u044E\u0431\u0438\u0442\u0435\u043B\u044C"
+  - "\u041E\u043F\u044B\u0442\u043D\u044B\u0439"
+  - "\u041F\u0440\u043E\u0444\u0435\u0441\u0441\u0438\u043E\u043D\u0430\u043B"
+  - "\u042D\u043A\u0441\u043F\u0435\u0440\u0442"
+  - "\u041C\u0430\u0441\u0442\u0435\u0440"
+  - "\u041C\u0430\u0440\u0430\u0444\u043E\u043D\u0435\u0446"
+  - "\u041A\u043E\u0440\u043E\u043B\u044C \u043C\u0430\u0440\u0448\u043C\u0435\u043B\u043B\u043E\u0443"
+  - "\u0411\u043E\u0433 \u043C\u0430\u0440\u0448\u043C\u0435\u043B\u043B\u043E\u0443"
+  - MLG-PRO

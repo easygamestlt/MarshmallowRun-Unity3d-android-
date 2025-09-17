@@ -1,0 +1,402 @@
+fileFormatVersion: 2
+guid: 5d141b1efcf3f704da8458472b204737
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8955993889565497164
+    second: "\u0420\u0435\u0441\u0443\u0440\u0441 1xhdpi_0"
+  - first:
+      213: -7877466383750770734
+    second: "\u0420\u0435\u0441\u0443\u0440\u0441 1xhdpi_1"
+  - first:
+      213: -6119624700162544715
+    second: "\u0420\u0435\u0441\u0443\u0440\u0441 1xhdpi_4"
+  - first:
+      213: 5856797959504070076
+    second: "\u0420\u0435\u0441\u0443\u0440\u0441 1xhdpi_6"
+  - first:
+      213: 5389773187151937262
+    second: "\u0420\u0435\u0441\u0443\u0440\u0441 1xhdpi_7"
+  - first:
+      213: -7948222578136138493
+    second: "\u0420\u0435\u0441\u0443\u0440\u0441 1xhdpi_8"
+  - first:
+      213: -634861349378333580
+    second: "\u0420\u0435\u0441\u0443\u0440\u0441 1xhdpi_9"
+  - first:
+      213: 5248428353074579078
+    second: "\u0420\u0435\u0441\u0443\u0440\u0441 1xhdpi_10"
+  - first:
+      213: 8272551485359156015
+    second: "\u0420\u0435\u0441\u0443\u0440\u0441 1xhdpi_11"
+  - first:
+      213: 1670692524491335074
+    second: "\u0420\u0435\u0441\u0443\u0440\u0441 1xhdpi_12"
+  - first:
+      213: -4531424097914290982
+    second: levelIcons_0
+  - first:
+      213: 1694010368897413259
+    second: levelIcons_1
+  - first:
+      213: -4605453218417488413
+    second: levelIcons_4
+  - first:
+      213: 3967013670115731300
+    second: levelIcons_6
+  - first:
+      213: 4245215216469754034
+    second: levelIcons_7
+  - first:
+      213: -307604461769145182
+    second: levelIcons_8
+  - first:
+      213: -6551500989891806460
+    second: levelIcons_9
+  - first:
+      213: 1953371533855226298
+    second: levelIcons_10
+  - first:
+      213: 5506917166076728132
+    second: levelIcons_11
+  - first:
+      213: 7720523257364446103
+    second: levelIcons_12
+  externalObjects: {}
+  serializedVersion: 11
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 48
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: levelIcons_0
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 2550
+        width: 394
+        height: 377
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adc7c2d9ac52d11c0800000000000000
+      internalID: -4531424097914290982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levelIcons_1
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 2568
+        width: 700
+        height: 387
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8075fb8475528710800000000000000
+      internalID: 1694010368897413259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levelIcons_4
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 2509
+        width: 531
+        height: 446
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3edcb86d2b42610c0800000000000000
+      internalID: -4605453218417488413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levelIcons_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1781
+        width: 527
+        height: 521
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 467ed523ae9ad0730800000000000000
+      internalID: 3967013670115731300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levelIcons_7
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 1790
+        width: 574
+        height: 490
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b043cc4fb80aea30800000000000000
+      internalID: 4245215216469754034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levelIcons_8
+      rect:
+        serializedVersion: 2
+        x: 1482
+        y: 1777
+        width: 572
+        height: 561
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a4ccec2f5b2bbbf0800000000000000
+      internalID: -307604461769145182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levelIcons_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 900
+        width: 585
+        height: 613
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40bf0ef9f846415a0800000000000000
+      internalID: -6551500989891806460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levelIcons_10
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 900
+        width: 540
+        height: 641
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab9fcc58f05cb1b10800000000000000
+      internalID: 1953371533855226298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levelIcons_11
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 859
+        width: 566
+        height: 759
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44311835cff7c6c40800000000000000
+      internalID: 5506917166076728132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levelIcons_12
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 0
+        width: 676
+        height: 592
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79b795b5ffec42b60800000000000000
+      internalID: 7720523257364446103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

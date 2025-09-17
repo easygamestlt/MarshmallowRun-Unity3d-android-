@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10f9196226d3d0c4aadccfb87424db5c, type: 3}
+  m_Name: LocationData
+  m_EditorClassIdentifier: 
+  coinPrefab: {fileID: 8595562020839249762, guid: cedff27f15e5b87469b78795b79bd282,
+    type: 3}
+  obstaclePrefabs:
+  - {fileID: 6442159861707006723, guid: f337aeb6d089b6d4598f09c0efef023b, type: 3}
+  - {fileID: 4379454993251529022, guid: b87ce291dc04c4b439023103fcaa6633, type: 3}
+  - {fileID: 8476841159903811281, guid: ac06ab94b3b648e40bc1db60752260dd, type: 3}
+  threeLinesPrefabs:
+  - {fileID: 6180470126199152624, guid: 8fa0e140bfc6d62468152cf8a046a42f, type: 3}
+  - {fileID: 9009206579725500024, guid: 552d47c7b563f3847a90aa18d400856e, type: 3}
+  - {fileID: 2997773439080909735, guid: 2a09d3076d9ece74b8cc631b6bacc3a6, type: 3}
+  twoLinesPrefabs:
+  - {fileID: 2522454707517652336, guid: eade04ddd44673444bff6e2cc4559f0f, type: 3}
+  - {fileID: 7183851562539639823, guid: 45b9ffee6cb1e8745b1931197b4c4fe7, type: 3}

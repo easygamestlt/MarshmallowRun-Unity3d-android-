@@ -1,0 +1,103 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: GamePlayAtlas
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings:
+    - serializedVersion: 3
+      m_BuildTarget: Android
+      m_MaxTextureSize: 1024
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 52
+      m_TextureCompression: 1
+      m_CompressionQuality: 100
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    packingSettings:
+      serializedVersion: 2
+      padding: 2
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 1
+      enableTightPacking: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 2800000, guid: 0f822c7ff6da9ed46b8dc6f6fe9872f5, type: 3}
+    - {fileID: 2800000, guid: 9e3d68cda931d43418aa1032e1a6bb7b, type: 3}
+    - {fileID: 2800000, guid: f60f8dd480d8bb344ba42c6317ecd907, type: 3}
+    - {fileID: 2800000, guid: 9110c61a1fe1a45439f0b781a2c59276, type: 3}
+    - {fileID: 2800000, guid: 9ca613744c3c1ef41a2fcd60c5513971, type: 3}
+    - {fileID: 2800000, guid: 688ecc07e1c16274591de069588fe371, type: 3}
+    - {fileID: 2800000, guid: aad7fc2b42e786e4396284512d86e812, type: 3}
+    - {fileID: 2800000, guid: debdeca97c7c29d48973f369027f9696, type: 3}
+    - {fileID: 2800000, guid: c80ecfe58b24f7247a0a35e7b080a179, type: 3}
+    - {fileID: 2800000, guid: af62577f66630fa4190bd22dce4ee169, type: 3}
+    - {fileID: 2800000, guid: 7794cb697f2a6874b8559c6b2762501c, type: 3}
+    - {fileID: 2800000, guid: a3874b95a42f5e646b211fe52b5cb742, type: 3}
+    - {fileID: 2800000, guid: 8cca55a07b996094ab4be017eb4b19b1, type: 3}
+    - {fileID: 2800000, guid: be19cb804d9424f4eb870867b5c5dcff, type: 3}
+    - {fileID: 2800000, guid: a40e821d6c61c30468d70a68beaaa191, type: 3}
+    - {fileID: 2800000, guid: 3584a2a806aa51b4db5cf0fad09a42af, type: 3}
+    totalSpriteSurfaceArea: 382660
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: be19cb804d9424f4eb870867b5c5dcff, type: 3}
+  - {fileID: 21300000, guid: 8cca55a07b996094ab4be017eb4b19b1, type: 3}
+  - {fileID: 21300000, guid: 9ca613744c3c1ef41a2fcd60c5513971, type: 3}
+  - {fileID: 21300000, guid: f60f8dd480d8bb344ba42c6317ecd907, type: 3}
+  - {fileID: 21300000, guid: a3874b95a42f5e646b211fe52b5cb742, type: 3}
+  - {fileID: 21300000, guid: c80ecfe58b24f7247a0a35e7b080a179, type: 3}
+  - {fileID: 21300000, guid: 688ecc07e1c16274591de069588fe371, type: 3}
+  - {fileID: 21300000, guid: 3584a2a806aa51b4db5cf0fad09a42af, type: 3}
+  - {fileID: 21300000, guid: 7794cb697f2a6874b8559c6b2762501c, type: 3}
+  - {fileID: 21300000, guid: debdeca97c7c29d48973f369027f9696, type: 3}
+  - {fileID: 21300000, guid: 9110c61a1fe1a45439f0b781a2c59276, type: 3}
+  - {fileID: 21300000, guid: aad7fc2b42e786e4396284512d86e812, type: 3}
+  - {fileID: 21300000, guid: a40e821d6c61c30468d70a68beaaa191, type: 3}
+  - {fileID: 21300000, guid: 9e3d68cda931d43418aa1032e1a6bb7b, type: 3}
+  - {fileID: 21300000, guid: af62577f66630fa4190bd22dce4ee169, type: 3}
+  - {fileID: 21300000, guid: 0f822c7ff6da9ed46b8dc6f6fe9872f5, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - rightHand
+  - rightLeg
+  - cloud
+  - doubleCoinxhdpi
+  - shadow
+  - coinxhdpi
+  - box
+  - leftLeg
+  - shield
+  - circleFade
+  - magnetxhdpi
+  - body
+  - leftHand
+  - accelerationxhdpi
+  - hexagon
+  - shieldxhdpi
+  m_RenderDataMap: {}
+  m_Tag: GamePlayAtlas
+  m_IsVariant: 0

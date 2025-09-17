@@ -1,0 +1,101 @@
+{
+    "m_SelectedDeviceId": "23419c287d94",
+    "m_SelectedPackage": {
+        "deviceId": "23419c287d94",
+        "name": "com.easygamestlt.marshmallowrun",
+        "processId": 31251,
+        "exited": false
+    },
+    "m_SelectedPriority": 0,
+    "m_KnownPackagesForSerialization": [
+        {
+            "deviceId": "23419c287d94",
+            "name": "com.google.android.play.games",
+            "processId": 2150,
+            "exited": true
+        },
+        {
+            "deviceId": "23419c287d94",
+            "name": "com.easygamestlt.marshmallowrun",
+            "processId": 3438,
+            "exited": true
+        },
+        {
+            "deviceId": "23419c287d94",
+            "name": "com.miui.home",
+            "processId": 2615,
+            "exited": true
+        },
+        {
+            "deviceId": "23419c287d94",
+            "name": "com.miui.home",
+            "processId": 2508,
+            "exited": true
+        },
+        {
+            "deviceId": "23419c287d94",
+            "name": "com.easygamestlt.marshmallowrun",
+            "processId": 18406,
+            "exited": true
+        },
+        {
+            "deviceId": "23419c287d94",
+            "name": "com.easygamestlt.marshmallowrun",
+            "processId": 31251,
+            "exited": false
+        }
+    ],
+    "m_Tags": {
+        "m_Entries": [
+            {
+                "m_Name": "Filter by all listed tags",
+                "m_Selected": false
+            },
+            {
+                "m_Name": "No Filter",
+                "m_Selected": true
+            },
+            {
+                "m_Name": "",
+                "m_Selected": false
+            },
+            {
+                "m_Name": "Tag Control...",
+                "m_Selected": false
+            },
+            {
+                "m_Name": "",
+                "m_Selected": false
+            },
+            {
+                "m_Name": "Unity",
+                "m_Selected": false
+            },
+            {
+                "m_Name": "CRASH",
+                "m_Selected": false
+            }
+        ]
+    },
+    "m_MemoryViewerState": {
+        "MemoryWindowHeight": 300.0,
+        "MemoryWindowWidth": 170.0,
+        "MemoryTypeEnabled": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+        ],
+        "MemoryGroup": 2,
+        "Behavior": 0
+    },
+    "m_Filter": "",
+    "m_FilterIsRegularExpression": false,
+    "m_SymbolPaths": []
+}
